@@ -47,6 +47,6 @@ ___
 
 ## Дополнительные материалы
 
-Краткая выжимка: [SUMMARY.md](SUMMARY.md)  
+Кратко: [SUMMARY.md](SUMMARY.md)  
 Готовые примеры кода для запуска [main.py](main.py)  
 Задачи: [TASKS.md](TASKS.md)
