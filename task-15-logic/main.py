@@ -1,8 +1,4 @@
-print("=== 0. Импликация X -> Y на Python: X <= Y ===")
-print("True  <= False ->", True <= False, " # из истины не следует ложь")
-print("False <= False ->", False <= False)
-
-print("\n=== 1. Делимость: наибольшее A (B = [70; 90]) ===")
+print("=== 1. Делимость: наибольшее A (B = [70; 90]) ===")
 res = []
 for A in range(1, 1000):
     if all((x % A == 0) or ((70 <= x <= 90) <= (x % 22 != 0)) for x in range(1, 1000)):
